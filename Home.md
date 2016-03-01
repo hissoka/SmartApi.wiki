@@ -12,10 +12,11 @@ You will find in next pages a simple > Demo How  To use our APi in your java pro
   5. HOST like (www.google.com)
   6. IP Adress
   7.  Card PAyment
-         * *  VISA CARD
-         * *  VISA CARD
-         * *  VISA CARD
-         * *  VISA CARD
+         *   VISA CARD
+         *   Master CARD
+         *   JCB CARD
+         *   Discover CARD
+         *   Americain Express CARD
 
 
   
